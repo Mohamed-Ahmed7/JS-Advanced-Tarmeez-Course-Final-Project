@@ -1,0 +1,24 @@
+body {
+  background-color: #f0ecff;
+}
+.modal-open {
+  overflow: auto !important;
+  padding-right: 0 !important;
+}
+.container .posts .card-header img,
+#profile-info .profile-img {
+  width: 40px;
+  height: 40px;
+}
+
+:is(.like-btn, .comment-btn, .share-btn) {
+  transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+  cursor: pointer;
+}
+:is(.like-btn, .comment-btn, .share-btn):hover {
+  background-color: #f6f6f6;
+}
